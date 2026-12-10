@@ -1,21 +1,25 @@
 /*
 ===============================================================
-Write a program to find the sum of all odd numbers
- between 1 and N.
+Write a C program to print all the numbers from 1 to 50 
+that are divisible by both 3 and 5 using a for loop and and 
+if condition.
+Requirements:
+1. Use a for loop to iterate from 1 to 50.
+2. Use an if condition to check whether a number is divisible 
+by both 3 and 5.
+3. Print only the numbers that satisfy the condition.
 ===============================================================
 */
 
+
 #include<stdio.h>
 int main(){
-    int N ;
-    printf("enter the positive number:");
-    scanf("%d",&N);
-    int a = 0 ;
-    for ( int i = 1 ; i <= N ; i++ ){
-        if ( i % 2 != 0 ){
-            a = a + i;        
+    for ( int i = 1 ; i <= 50 ; i++ ){
+        if ( i % 3 == 0 ){
+            if ( i % 5 == 0 ){
+                printf("%d\n", i);
+            }
         }
     }
-    printf("The sum of N odd number is %d", a);
     return 0 ;
 }

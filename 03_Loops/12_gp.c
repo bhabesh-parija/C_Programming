@@ -1,6 +1,6 @@
 /*
 ===============================================================
-            Display this GP - 3,12,48,.. upto ‘n’ terms.
+     Display this GP - 1,2,4,8,16,32,.. upto ‘n’ terms.
 ===============================================================
 */
 
@@ -9,10 +9,10 @@ int main(){
     int n ;
     printf("Enter the number:");
     scanf("%d", &n);
-    int a = 3 ;
-    for ( int i = 1 ; i <= n ; i++){
+    int a = 1 ;
+    for ( int i = 1 ; i <= n ; i++ ){
         printf("%d ", a);
-        a = a * 4 ;
+        a = a * 2 ;
     }
     return 0;
 }

@@ -1,25 +1,46 @@
 /*
 ===============================================================
-Write a C program to print all the numbers from 1 to 50 
-that are divisible by both 3 and 5 using a for loop and and 
-if condition.
-Requirements:
-1. Use a for loop to iterate from 1 to 50.
-2. Use an if condition to check whether a number is divisible 
-by both 3 and 5.
-3. Print only the numbers that satisfy the condition.
+            Number Guessing Game
+How the game works
+1. Set a secret number (for example, 25).
+2. Give the user 5 attempts.
+3. Ask the user to guess the number.
+4. If the guess is greater than the secret number, print 
+"Too High".
+5. If the guess is smaller, print "Too Low".
+6. If the guess is correct, print "Correct Guess!".
 ===============================================================
 */
 
 
-#include<stdio.h>
-int main(){
-    for ( int i = 1 ; i <= 50 ; i++ ){
-        if ( i % 3 == 0 ){
-            if ( i % 5 == 0 ){
-                printf("%d\n", i);
-            }
+#include <stdio.h>
+
+int main() {
+    int secret_number = 106 ;
+    int a = 0;
+    int i;
+
+    for (i = 1; i <= 5; i++) {
+        int guess_number;
+
+        printf("Guess the number: ");
+        scanf("%d", &guess_number);
+
+        if (guess_number == secret_number) {
+            a = 1;
+            break;
+        }
+        else {
+            printf("Try again! You have %d attempts left.\n", 5 - i);
         }
     }
-    return 0 ;
+
+    if (a == 1) {
+        printf("You Won in %d attempts!", i);
+    }
+    else {
+        printf("Better luck next time!");
+    }
+
+    return 0;
 }
